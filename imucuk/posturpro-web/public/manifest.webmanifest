@@ -1,0 +1,11 @@
+{
+  "name": "Postür Pro",
+  "short_name": "PostürPro",
+  "description": "Akıllı postür izleme",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#050816",
+  "theme_color": "#050816",
+  "lang": "tr",
+  "icons": []
+}
